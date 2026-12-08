@@ -1,230 +1,230 @@
 {
-  "generated_at": "2026-12-01T05:18:29.836233+00:00",
+  "generated_at": "2026-12-08T03:53:13.140205+00:00",
   "period": {
-    "week_start": "2026-11-24",
-    "month_start": "2026-11-03",
-    "end": "2026-11-30"
+    "week_start": "2026-12-01",
+    "month_start": "2026-11-10",
+    "end": "2026-12-07"
   },
   "channel": {
     "id": "UCPd9S8PyrN_w9kZ9DZ5nXJA",
     "title": "SilentVision ",
     "subscribers": 125,
     "hidden_subscribers": false,
-    "total_views": 70328,
-    "video_count": 350
+    "total_views": 70384,
+    "video_count": 363
   },
   "last_7_days": {
-    "views": 43,
+    "views": 49,
     "watch_minutes": 9,
     "subs_gained": 0,
     "subs_lost": 0,
-    "likes": 0,
-    "comments": 0,
+    "likes": -2,
+    "comments": 1,
     "shares": 0,
-    "avg_view_seconds": 31,
-    "avg_view_percent": 77.0
+    "avg_view_seconds": 23,
+    "avg_view_percent": 51.4
   },
   "last_28_days": {
-    "views": 261,
-    "watch_minutes": 39,
+    "views": 247,
+    "watch_minutes": 38,
     "subs_gained": 0,
     "subs_lost": 0
   },
   "top_videos": [
     {
+      "id": "vdCNH2yYOAc",
+      "title": "The Velvet Worm: Nature's Sticky Slime Gun",
+      "views": 7,
+      "watch_minutes": 2,
+      "avg_view_percent": 49.8,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=vdCNH2yYOAc"
+    },
+    {
+      "id": "ie4mw0Qystw",
+      "title": "The Hidden Speaker Inside Your Head",
+      "views": 5,
+      "watch_minutes": 0,
+      "avg_view_percent": 49.0,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=ie4mw0Qystw"
+    },
+    {
+      "id": "yzW9BNFaMHc",
+      "title": "The Yeti Crab: Ocean\u2019s Living Food Farm",
+      "views": 5,
+      "watch_minutes": 1,
+      "avg_view_percent": 74.5,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=yzW9BNFaMHc"
+    },
+    {
+      "id": "YsH9gfnqWXk",
+      "title": "Your Brain's Hidden GPS: The Silent Navigator Inside",
+      "views": 4,
+      "watch_minutes": 1,
+      "avg_view_percent": 65.3,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=YsH9gfnqWXk"
+    },
+    {
+      "id": "PFD7z7EQPUw",
+      "title": "The Secret Brain Inside Your Heart",
+      "views": 3,
+      "watch_minutes": 0,
+      "avg_view_percent": 9.0,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=PFD7z7EQPUw"
+    },
+    {
       "id": "c1ZY778RySM",
       "title": "You Are Born with 300 Pain Sensors in Your Eyes",
-      "views": 7,
+      "views": 3,
       "watch_minutes": 0,
-      "avg_view_percent": 67.8,
+      "avg_view_percent": 78.9,
       "likes": 0,
       "url": "https://www.youtube.com/watch?v=c1ZY778RySM"
     },
     {
-      "id": "KaTvYaPvR6I",
-      "title": "The Solenodon: Caribbean Mammal With a Snake\u2011Like Venom Bite",
-      "views": 4,
-      "watch_minutes": 4,
-      "avg_view_percent": 594.9,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=KaTvYaPvR6I"
-    },
-    {
-      "id": "99I2Uisc3Wk",
-      "title": "The SHOCKING Power Inside Your Head: Brain Lights a Bulb",
+      "id": "UXJZl-PdBUg",
+      "title": "The Yeti Crab: Farming Bacteria on Its Hairy Claws",
       "views": 2,
       "watch_minutes": 0,
-      "avg_view_percent": 0.0,
+      "avg_view_percent": 21.0,
       "likes": 0,
-      "url": "https://www.youtube.com/watch?v=99I2Uisc3Wk"
+      "url": "https://www.youtube.com/watch?v=UXJZl-PdBUg"
     },
     {
-      "id": "FTyie2mbtAI",
-      "title": "The Star That Could Swallow Our Solar System",
+      "id": "h0dB3gBHQXo",
+      "title": "The Yeti Crab: Nature\u2019s Deep\u2011Sea Bacterial Farmer",
       "views": 2,
       "watch_minutes": 0,
-      "avg_view_percent": 0.0,
+      "avg_view_percent": 33.3,
       "likes": 0,
-      "url": "https://www.youtube.com/watch?v=FTyie2mbtAI"
-    },
-    {
-      "id": "X7xQtUmbjhI",
-      "title": "The Yeti Crab: Deep\u2011Sea Creature That Grows Its Own Food",
-      "views": 2,
-      "watch_minutes": 0,
-      "avg_view_percent": 2.6,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=X7xQtUmbjhI"
-    },
-    {
-      "id": "eWFKoLTgJPA",
-      "title": "The SHOCKING Venomous Bite of the Solenodon",
-      "views": 2,
-      "watch_minutes": 0,
-      "avg_view_percent": 0.0,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=eWFKoLTgJPA"
-    },
-    {
-      "id": "kbSYouEwVUU",
-      "title": "Why Your Heart Beats Faster Every Time You Breathe In",
-      "views": 2,
-      "watch_minutes": 0,
-      "avg_view_percent": 13.4,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=kbSYouEwVUU"
-    },
-    {
-      "id": "rhGxDuHZRrU",
-      "title": "The Pistol Shrimp: Ocean\u2019s Hotter\u2011Than\u2011Sun Weapon",
-      "views": 2,
-      "watch_minutes": 0,
-      "avg_view_percent": 15.7,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=rhGxDuHZRrU"
+      "url": "https://www.youtube.com/watch?v=h0dB3gBHQXo"
     }
   ],
   "analytics_error": null,
   "recent_uploads": [
     {
-      "id": "ltOUrBgBoIQ",
-      "title": "The Silver Ant That Runs on the Hottest Sand",
-      "published_at": "2026-12-01T04:24:32Z",
+      "id": "_RAHutdZs1w",
+      "title": "The Hidden Sandstorm Inside Your Head That Keeps You Balanced",
+      "published_at": "2026-12-07T01:44:20Z",
+      "duration_seconds": 47,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=_RAHutdZs1w"
+    },
+    {
+      "id": "Fm4HS2dj5yE",
+      "title": "Why a Venus Day Is Longer Than Its Year",
+      "published_at": "2026-12-06T21:40:21Z",
       "duration_seconds": 51,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=ltOUrBgBoIQ"
-    },
-    {
-      "id": "YsH9gfnqWXk",
-      "title": "Your Brain's Hidden GPS: The Silent Navigator Inside",
-      "published_at": "2026-11-30T20:09:32Z",
-      "duration_seconds": 46,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=YsH9gfnqWXk"
-    },
-    {
-      "id": "X5d0fzws0XQ",
-      "title": "The Barreleye: Deep Sea's Transparent-Headed Predator",
-      "published_at": "2026-11-30T01:49:03Z",
-      "duration_seconds": 46,
       "views": 1,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=X5d0fzws0XQ"
+      "url": "https://www.youtube.com/watch?v=Fm4HS2dj5yE"
     },
     {
-      "id": "dTVWwG_ILjs",
-      "title": "The Venomous Mammal You\u2019ve Never Heard Of",
-      "published_at": "2026-11-29T16:12:06Z",
+      "id": "Qwi5npMsilQ",
+      "title": "The Hidden Brain Inside Your Gut Controls More Than Digestion",
+      "published_at": "2026-12-06T16:19:25Z",
+      "duration_seconds": 54,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=Qwi5npMsilQ"
+    },
+    {
+      "id": "3v8CJCybEno",
+      "title": "The Pistol Shrimp: Nature's Supernova Cannon",
+      "published_at": "2026-12-06T01:28:09Z",
       "duration_seconds": 49,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=dTVWwG_ILjs"
+      "url": "https://www.youtube.com/watch?v=3v8CJCybEno"
     },
     {
-      "id": "U4JZljWtlo8",
-      "title": "The SHOCKING Truth: Mercury's Day Is Longer Than Its Year",
-      "published_at": "2026-11-29T01:05:10Z",
-      "duration_seconds": 53,
+      "id": "X7AZ7iEcE9o",
+      "title": "Why Your Ears Keep Growing Long After Adulthood",
+      "published_at": "2026-12-05T21:43:59Z",
+      "duration_seconds": 45,
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=X7AZ7iEcE9o"
+    },
+    {
+      "id": "dXkSFssgQ9w",
+      "title": "The Yeti Crab: Farming Toxic Bacteria on Its Hairy Claws",
+      "published_at": "2026-12-05T16:19:53Z",
+      "duration_seconds": 56,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=U4JZljWtlo8"
+      "url": "https://www.youtube.com/watch?v=dXkSFssgQ9w"
     },
     {
-      "id": "UMaDkoVxB0w",
-      "title": "The Solenodon: Caribbean Mammal with Snake\u2011Like Venom",
-      "published_at": "2026-11-28T21:33:53Z",
+      "id": "vdCNH2yYOAc",
+      "title": "The Velvet Worm: Nature's Sticky Slime Gun",
+      "published_at": "2026-12-04T21:49:03Z",
+      "duration_seconds": 49,
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=vdCNH2yYOAc"
+    },
+    {
+      "id": "5d_dDxoWgNM",
+      "title": "The SHOCKING Truth About Mercury\u2019s 176\u2011Day Sunrise",
+      "published_at": "2026-12-04T15:50:41Z",
+      "duration_seconds": 45,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=5d_dDxoWgNM"
+    },
+    {
+      "id": "yzW9BNFaMHc",
+      "title": "The Yeti Crab: Ocean\u2019s Living Food Farm",
+      "published_at": "2026-12-03T20:26:46Z",
+      "duration_seconds": 53,
+      "views": 5,
+      "likes": 0,
+      "comments": 1,
+      "url": "https://www.youtube.com/watch?v=yzW9BNFaMHc"
+    },
+    {
+      "id": "PFD7z7EQPUw",
+      "title": "The Secret Brain Inside Your Heart",
+      "published_at": "2026-12-03T08:55:05Z",
+      "duration_seconds": 45,
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=PFD7z7EQPUw"
+    },
+    {
+      "id": "KMmJv-s5R6g",
+      "title": "The Planet Where Sunrise Rises From the West",
+      "published_at": "2026-12-02T15:57:15Z",
       "duration_seconds": 52,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=UMaDkoVxB0w"
+      "url": "https://www.youtube.com/watch?v=KMmJv-s5R6g"
     },
     {
-      "id": "fGF19KiIkOY",
-      "title": "The SHOCKING Reason Your Yawns Cool Your Brain",
-      "published_at": "2026-11-27T17:25:25Z",
+      "id": "tVBnKu-0sso",
+      "title": "The Icefish with Invisible Blood: Antarctica's Clear\u2011Blooded Survivor",
+      "published_at": "2026-12-02T04:17:17Z",
       "duration_seconds": 47,
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=fGF19KiIkOY"
-    },
-    {
-      "id": "KaTvYaPvR6I",
-      "title": "The Solenodon: Caribbean Mammal With a Snake\u2011Like Venom Bite",
-      "published_at": "2026-11-27T02:40:25Z",
-      "duration_seconds": 46,
-      "views": 4,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=KaTvYaPvR6I"
-    },
-    {
-      "id": "wvo46lmdsa4",
-      "title": "The SHOCKING Truth About Your Stomach Eating Itself",
-      "published_at": "2026-11-26T22:46:33Z",
-      "duration_seconds": 51,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=wvo46lmdsa4"
-    },
-    {
-      "id": "rhGxDuHZRrU",
-      "title": "The Pistol Shrimp: Ocean\u2019s Hotter\u2011Than\u2011Sun Weapon",
-      "published_at": "2026-11-26T17:43:21Z",
-      "duration_seconds": 49,
-      "views": 2,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=rhGxDuHZRrU"
-    },
-    {
-      "id": "65FhUdL71ks",
-      "title": "The Tuatara's Secret Third Eye That Controls Its Sunbathing",
-      "published_at": "2026-11-25T22:57:19Z",
-      "duration_seconds": 46,
-      "views": 1,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=65FhUdL71ks"
-    },
-    {
-      "id": "4z3OdQ0G-4k",
-      "title": "The SHOCKING Power of Your Heart's Blood Cannon",
-      "published_at": "2026-11-25T03:22:33Z",
-      "duration_seconds": 46,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=4z3OdQ0G-4k"
+      "url": "https://www.youtube.com/watch?v=tVBnKu-0sso"
     }
   ]
 }
