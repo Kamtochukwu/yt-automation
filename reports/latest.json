@@ -1,230 +1,230 @@
 {
-  "generated_at": "2026-12-15T11:45:43.510119+00:00",
+  "generated_at": "2026-12-21T22:18:06.762852+00:00",
   "period": {
-    "week_start": "2026-12-08",
-    "month_start": "2026-11-17",
-    "end": "2026-12-14"
+    "week_start": "2026-12-14",
+    "month_start": "2026-11-23",
+    "end": "2026-12-20"
   },
   "channel": {
     "id": "UCPd9S8PyrN_w9kZ9DZ5nXJA",
     "title": "SilentVision ",
     "subscribers": 125,
     "hidden_subscribers": false,
-    "total_views": 70426,
-    "video_count": 377
+    "total_views": 70482,
+    "video_count": 391
   },
   "last_7_days": {
-    "views": 23,
-    "watch_minutes": 3,
+    "views": 39,
+    "watch_minutes": 2,
     "subs_gained": 0,
     "subs_lost": 0,
-    "likes": 0,
+    "likes": -1,
     "comments": 0,
     "shares": 0,
-    "avg_view_seconds": 14,
-    "avg_view_percent": 27.6
+    "avg_view_seconds": 10,
+    "avg_view_percent": 20.5
   },
   "last_28_days": {
-    "views": 229,
+    "views": 216,
     "watch_minutes": 37,
     "subs_gained": 0,
     "subs_lost": 0
   },
   "top_videos": [
     {
-      "id": "IJFKtHtHSf4",
-      "title": "Why Your Stomach Growls When You're Nervous",
+      "id": "IY3onZh6JCQ",
+      "title": "The SHOCKING Truth About Enceladus' Ice Geysers",
+      "views": 5,
+      "watch_minutes": 0,
+      "avg_view_percent": 18.3,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=IY3onZh6JCQ"
+    },
+    {
+      "id": "PWmt8i5tvyg",
+      "title": "The Nose's Hidden Slime Factory: 1 Liter Daily",
       "views": 4,
-      "watch_minutes": 1,
-      "avg_view_percent": 143.9,
+      "watch_minutes": 0,
+      "avg_view_percent": 24.0,
       "likes": 0,
-      "url": "https://www.youtube.com/watch?v=IJFKtHtHSf4"
+      "url": "https://www.youtube.com/watch?v=PWmt8i5tvyg"
     },
     {
-      "id": "EdyAZvaMZ9M",
-      "title": "The Mouse That Sheds Skin and Heals Without Scars",
+      "id": "cWQG7F5BnV8",
+      "title": "The Sea Cucumber's Shocking Self\u2011Evisceration Survival Trick",
+      "views": 4,
+      "watch_minutes": 0,
+      "avg_view_percent": 18.2,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=cWQG7F5BnV8"
+    },
+    {
+      "id": "xaRwmYV7kZE",
+      "title": "Your Heart Is a Living Magnet: The Pulse Compass Secret",
+      "views": 4,
+      "watch_minutes": 0,
+      "avg_view_percent": 6.2,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=xaRwmYV7kZE"
+    },
+    {
+      "id": "IzR2gwTNsPY",
+      "title": "The Hagfish: Nature's Slime Monster That Chokes Sharks",
+      "views": 3,
+      "watch_minutes": 0,
+      "avg_view_percent": 0.0,
+      "likes": 0,
+      "url": "https://www.youtube.com/watch?v=IzR2gwTNsPY"
+    },
+    {
+      "id": "rUw0sblbi50",
+      "title": "The Solenodon: Venomous Mammal That Bites Like a Snake",
       "views": 2,
       "watch_minutes": 0,
-      "avg_view_percent": 33.6,
+      "avg_view_percent": 28.2,
       "likes": 0,
-      "url": "https://www.youtube.com/watch?v=EdyAZvaMZ9M"
-    },
-    {
-      "id": "Fm4HS2dj5yE",
-      "title": "Why a Venus Day Is Longer Than Its Year",
-      "views": 2,
-      "watch_minutes": 0,
-      "avg_view_percent": 2.0,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=Fm4HS2dj5yE"
-    },
-    {
-      "id": "1tZHVTvoEWg",
-      "title": "Your Skin Is a Hidden Battery Generating Tiny Electricity",
-      "views": 1,
-      "watch_minutes": 0,
-      "avg_view_percent": 11.2,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=1tZHVTvoEWg"
+      "url": "https://www.youtube.com/watch?v=rUw0sblbi50"
     },
     {
       "id": "45vT687j2uw",
       "title": "The Caribbean Mammal That Packs a Snake\u2019s Poison",
       "views": 1,
       "watch_minutes": 0,
-      "avg_view_percent": 0.0,
+      "avg_view_percent": 11.0,
       "likes": 0,
       "url": "https://www.youtube.com/watch?v=45vT687j2uw"
     },
     {
-      "id": "65FhUdL71ks",
-      "title": "The Tuatara's Secret Third Eye That Controls Its Sunbathing",
-      "views": 1,
-      "watch_minutes": 0,
-      "avg_view_percent": 5.9,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=65FhUdL71ks"
-    },
-    {
-      "id": "AQvzpAy-RLs",
-      "title": "Your Spleen: The Secret Blood Tank That Powers Your Sprint",
-      "views": 1,
-      "watch_minutes": 0,
-      "avg_view_percent": 30.0,
-      "likes": 0,
-      "url": "https://www.youtube.com/watch?v=AQvzpAy-RLs"
-    },
-    {
-      "id": "KiLDiKCTc8E",
-      "title": "Venus' Backward Sunrise: Day Longer Than Its Year",
+      "id": "5LYiuHMAgqk",
+      "title": "Your Nose Lies: The Phantom Scent Trick You Never Notice",
       "views": 1,
       "watch_minutes": 0,
       "avg_view_percent": 0.0,
       "likes": 0,
-      "url": "https://www.youtube.com/watch?v=KiLDiKCTc8E"
+      "url": "https://www.youtube.com/watch?v=5LYiuHMAgqk"
     }
   ],
   "analytics_error": null,
   "recent_uploads": [
     {
-      "id": "jZxHy8SxhvM",
-      "title": "The Hidden Brain in Your Gut That Outsmarts Your Spine",
-      "published_at": "2026-12-15T03:27:16Z",
-      "duration_seconds": 42,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=jZxHy8SxhvM"
-    },
-    {
-      "id": "-JoLTFoFSmM",
-      "title": "The Snowball Moon Shooting Ice Geysers Higher Than Everest",
-      "published_at": "2026-12-14T08:56:26Z",
-      "duration_seconds": 44,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=-JoLTFoFSmM"
-    },
-    {
-      "id": "cZSkPvmj6Uo",
-      "title": "The Hidden Rebirth Inside Your Stomach",
-      "published_at": "2026-12-14T04:48:25Z",
-      "duration_seconds": 43,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=cZSkPvmj6Uo"
-    },
-    {
-      "id": "W8b6ms_03As",
-      "title": "The Blind Cave Salamander That Survives a Decade Without Food",
-      "published_at": "2026-12-13T05:29:36Z",
-      "duration_seconds": 49,
-      "views": 6,
-      "likes": 0,
-      "comments": 0,
-      "url": "https://www.youtube.com/watch?v=W8b6ms_03As"
-    },
-    {
-      "id": "PaXFzu9Iq14",
-      "title": "The Hidden Sandstorm Inside Your Head That Guides Gravity",
-      "published_at": "2026-12-12T23:03:37Z",
+      "id": "QDIKOtNJ0hU",
+      "title": "Your Head's Hidden GPS: How the Inner Ear Keeps You Upright",
+      "published_at": "2026-12-21T16:50:20Z",
       "duration_seconds": 48,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=PaXFzu9Iq14"
+      "url": "https://www.youtube.com/watch?v=QDIKOtNJ0hU"
     },
     {
-      "id": "Y9YQuw_qUU4",
-      "title": "The Thorny Dragon\u2019s Secret Water\u2011Pipe Skin",
-      "published_at": "2026-12-12T10:27:17Z",
-      "duration_seconds": 49,
+      "id": "nwI_hW7I2QI",
+      "title": "The SHOCKING Secret of the Yeti Crab's Living Garden",
+      "published_at": "2026-12-20T13:12:43Z",
+      "duration_seconds": 51,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=Y9YQuw_qUU4"
+      "url": "https://www.youtube.com/watch?v=nwI_hW7I2QI"
     },
     {
-      "id": "sdKsxAWgMKM",
-      "title": "Why Your Brain Hides Every Blink From Your Sight",
-      "published_at": "2026-12-12T00:24:02Z",
-      "duration_seconds": 49,
+      "id": "mkqtD01pH4Y",
+      "title": "The Icefish That Swims With Transparent Blood",
+      "published_at": "2026-12-19T18:03:27Z",
+      "duration_seconds": 51,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=mkqtD01pH4Y"
+    },
+    {
+      "id": "hP2Q7RprpYs",
+      "title": "Mercury's Day Is Longer Than Its Year \u2013 The Cosmic Paradox",
+      "published_at": "2026-12-19T13:07:21Z",
+      "duration_seconds": 52,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=sdKsxAWgMKM"
+      "url": "https://www.youtube.com/watch?v=hP2Q7RprpYs"
     },
     {
-      "id": "qNofmYclORs",
-      "title": "The SHOCKING Truth About Your Heart's Independent Beat",
-      "published_at": "2026-12-11T06:57:16Z",
-      "duration_seconds": 46,
-      "views": 0,
+      "id": "IzR2gwTNsPY",
+      "title": "The Hagfish: Nature's Slime Monster That Chokes Sharks",
+      "published_at": "2026-12-18T23:21:18Z",
+      "duration_seconds": 44,
+      "views": 3,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=qNofmYclORs"
+      "url": "https://www.youtube.com/watch?v=IzR2gwTNsPY"
     },
     {
-      "id": "IJFKtHtHSf4",
-      "title": "Why Your Stomach Growls When You're Nervous",
-      "published_at": "2026-12-10T08:45:47Z",
-      "duration_seconds": 46,
+      "id": "PWmt8i5tvyg",
+      "title": "The Nose's Hidden Slime Factory: 1 Liter Daily",
+      "published_at": "2026-12-18T13:48:36Z",
+      "duration_seconds": 48,
       "views": 4,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=IJFKtHtHSf4"
+      "url": "https://www.youtube.com/watch?v=PWmt8i5tvyg"
     },
     {
-      "id": "msTlyZCFMW8",
-      "title": "The Venomous Secret of the Hispaniolan Solenodon",
-      "published_at": "2026-12-10T04:55:00Z",
-      "duration_seconds": 51,
-      "views": 1,
+      "id": "xaRwmYV7kZE",
+      "title": "Your Heart Is a Living Magnet: The Pulse Compass Secret",
+      "published_at": "2026-12-17T18:49:44Z",
+      "duration_seconds": 44,
+      "views": 4,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=msTlyZCFMW8"
+      "url": "https://www.youtube.com/watch?v=xaRwmYV7kZE"
     },
     {
-      "id": "UfvB1xSeJ4U",
-      "title": "The Secret Illusion Your Brain Performs Every Blink",
-      "published_at": "2026-12-09T22:18:40Z",
+      "id": "cWQG7F5BnV8",
+      "title": "The Sea Cucumber's Shocking Self\u2011Evisceration Survival Trick",
+      "published_at": "2026-12-17T14:10:38Z",
+      "duration_seconds": 53,
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=cWQG7F5BnV8"
+    },
+    {
+      "id": "_YzwGB-ygkk",
+      "title": "Mercury's Day Is Twice Its Year: Sunrise Every Two Years",
+      "published_at": "2026-12-17T01:18:27Z",
+      "duration_seconds": 47,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=_YzwGB-ygkk"
+    },
+    {
+      "id": "vhYZpRgx3E0",
+      "title": "The Glass\u2011Headed Predator of the Deep Sea",
+      "published_at": "2026-12-16T22:02:56Z",
+      "duration_seconds": 48,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "url": "https://www.youtube.com/watch?v=vhYZpRgx3E0"
+    },
+    {
+      "id": "KXKrcbLD7E4",
+      "title": "The SHOCKING Reason Your Skin Still Raises Hair",
+      "published_at": "2026-12-16T09:06:15Z",
       "duration_seconds": 45,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=UfvB1xSeJ4U"
+      "url": "https://www.youtube.com/watch?v=KXKrcbLD7E4"
     },
     {
-      "id": "RK5tDa8vmsA",
-      "title": "The Pistol Shrimp\u2019s Sonic Blast Hotter Than the Sun",
-      "published_at": "2026-12-09T04:33:13Z",
-      "duration_seconds": 43,
+      "id": "BH-NuUB9gg4",
+      "title": "The Venomous Mammal Hidden in Caribbean Night",
+      "published_at": "2026-12-16T06:56:12Z",
+      "duration_seconds": 52,
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "url": "https://www.youtube.com/watch?v=RK5tDa8vmsA"
+      "url": "https://www.youtube.com/watch?v=BH-NuUB9gg4"
     }
   ]
 }

@@ -1,24 +1,24 @@
 # Channel progress: SilentVision 
 
-Generated 2026-12-15 11:45:43 UTC. Analytics window ends 2026-12-14 (YouTube lags about a day).
+Generated 2026-12-21 22:18:06 UTC. Analytics window ends 2026-12-20 (YouTube lags about a day).
 
 ## Lifetime totals
 
 - Subscribers: **125** (no change)
-- Total views: **70426** (+42 vs last report)
-- Videos: **377** (+14 vs last report)
+- Total views: **70482** (+56 vs last report)
+- Videos: **391** (+14 vs last report)
 
-## Last 7 days (2026-12-08 to 2026-12-14)
+## Last 7 days (2026-12-14 to 2026-12-20)
 
-- Views: **23**
-- Watch time: **3 minutes**
+- Views: **39**
+- Watch time: **2 minutes**
 - Subscribers: **+0 / -0**
-- Likes: 0  |  Comments: 0  |  Shares: 0
-- Avg view: 14s (27.6% of the video)
+- Likes: -1  |  Comments: 0  |  Shares: 0
+- Avg view: 10s (20.5% of the video)
 
-## Last 28 days (2026-11-17 to 2026-12-14)
+## Last 28 days (2026-11-23 to 2026-12-20)
 
-- Views: **229**
+- Views: **216**
 - Watch time: **37 minutes**
 - Subscribers: **+0 / -0**
 
@@ -26,28 +26,28 @@ Generated 2026-12-15 11:45:43 UTC. Analytics window ends 2026-12-14 (YouTube lag
 
 | Video | Views | Watch min | Avg % | Likes |
 | --- | ---: | ---: | ---: | ---: |
-| [Why Your Stomach Growls When You're Nervous](https://www.youtube.com/watch?v=IJFKtHtHSf4) | 4 | 1 | 143.9 | 0 |
-| [The Mouse That Sheds Skin and Heals Without Scars](https://www.youtube.com/watch?v=EdyAZvaMZ9M) | 2 | 0 | 33.6 | 0 |
-| [Why a Venus Day Is Longer Than Its Year](https://www.youtube.com/watch?v=Fm4HS2dj5yE) | 2 | 0 | 2.0 | 0 |
-| [Your Skin Is a Hidden Battery Generating Tiny Electricity](https://www.youtube.com/watch?v=1tZHVTvoEWg) | 1 | 0 | 11.2 | 0 |
-| [The Caribbean Mammal That Packs a Snake’s Poison](https://www.youtube.com/watch?v=45vT687j2uw) | 1 | 0 | 0.0 | 0 |
-| [The Tuatara's Secret Third Eye That Controls Its Sunbathing](https://www.youtube.com/watch?v=65FhUdL71ks) | 1 | 0 | 5.9 | 0 |
-| [Your Spleen: The Secret Blood Tank That Powers Your Sprint](https://www.youtube.com/watch?v=AQvzpAy-RLs) | 1 | 0 | 30.0 | 0 |
-| [Venus' Backward Sunrise: Day Longer Than Its Year](https://www.youtube.com/watch?v=KiLDiKCTc8E) | 1 | 0 | 0.0 | 0 |
+| [The SHOCKING Truth About Enceladus' Ice Geysers](https://www.youtube.com/watch?v=IY3onZh6JCQ) | 5 | 0 | 18.3 | 0 |
+| [The Nose's Hidden Slime Factory: 1 Liter Daily](https://www.youtube.com/watch?v=PWmt8i5tvyg) | 4 | 0 | 24.0 | 0 |
+| [The Sea Cucumber's Shocking Self‑Evisceration Survival Trick](https://www.youtube.com/watch?v=cWQG7F5BnV8) | 4 | 0 | 18.2 | 0 |
+| [Your Heart Is a Living Magnet: The Pulse Compass Secret](https://www.youtube.com/watch?v=xaRwmYV7kZE) | 4 | 0 | 6.2 | 0 |
+| [The Hagfish: Nature's Slime Monster That Chokes Sharks](https://www.youtube.com/watch?v=IzR2gwTNsPY) | 3 | 0 | 0.0 | 0 |
+| [The Solenodon: Venomous Mammal That Bites Like a Snake](https://www.youtube.com/watch?v=rUw0sblbi50) | 2 | 0 | 28.2 | 0 |
+| [The Caribbean Mammal That Packs a Snake’s Poison](https://www.youtube.com/watch?v=45vT687j2uw) | 1 | 0 | 11.0 | 0 |
+| [Your Nose Lies: The Phantom Scent Trick You Never Notice](https://www.youtube.com/watch?v=5LYiuHMAgqk) | 1 | 0 | 0.0 | 0 |
 
 ## Recent uploads
 
 | Video | Published | Length | Views | Likes | Comments |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [The Hidden Brain in Your Gut That Outsmarts Your Spine](https://www.youtube.com/watch?v=jZxHy8SxhvM) | 2026-12-15 | 42s | 0 | 0 | 0 |
-| [The Snowball Moon Shooting Ice Geysers Higher Than Everest](https://www.youtube.com/watch?v=-JoLTFoFSmM) | 2026-12-14 | 44s | 0 | 0 | 0 |
-| [The Hidden Rebirth Inside Your Stomach](https://www.youtube.com/watch?v=cZSkPvmj6Uo) | 2026-12-14 | 43s | 0 | 0 | 0 |
-| [The Blind Cave Salamander That Survives a Decade Without Food](https://www.youtube.com/watch?v=W8b6ms_03As) | 2026-12-13 | 49s | 6 | 0 | 0 |
-| [The Hidden Sandstorm Inside Your Head That Guides Gravity](https://www.youtube.com/watch?v=PaXFzu9Iq14) | 2026-12-12 | 48s | 0 | 0 | 0 |
-| [The Thorny Dragon’s Secret Water‑Pipe Skin](https://www.youtube.com/watch?v=Y9YQuw_qUU4) | 2026-12-12 | 49s | 0 | 0 | 0 |
-| [Why Your Brain Hides Every Blink From Your Sight](https://www.youtube.com/watch?v=sdKsxAWgMKM) | 2026-12-12 | 49s | 0 | 0 | 0 |
-| [The SHOCKING Truth About Your Heart's Independent Beat](https://www.youtube.com/watch?v=qNofmYclORs) | 2026-12-11 | 46s | 0 | 0 | 0 |
-| [Why Your Stomach Growls When You're Nervous](https://www.youtube.com/watch?v=IJFKtHtHSf4) | 2026-12-10 | 46s | 4 | 0 | 0 |
-| [The Venomous Secret of the Hispaniolan Solenodon](https://www.youtube.com/watch?v=msTlyZCFMW8) | 2026-12-10 | 51s | 1 | 0 | 0 |
-| [The Secret Illusion Your Brain Performs Every Blink](https://www.youtube.com/watch?v=UfvB1xSeJ4U) | 2026-12-09 | 45s | 0 | 0 | 0 |
-| [The Pistol Shrimp’s Sonic Blast Hotter Than the Sun](https://www.youtube.com/watch?v=RK5tDa8vmsA) | 2026-12-09 | 43s | 0 | 0 | 0 |
+| [Your Head's Hidden GPS: How the Inner Ear Keeps You Upright](https://www.youtube.com/watch?v=QDIKOtNJ0hU) | 2026-12-21 | 48s | 0 | 0 | 0 |
+| [The SHOCKING Secret of the Yeti Crab's Living Garden](https://www.youtube.com/watch?v=nwI_hW7I2QI) | 2026-12-20 | 51s | 0 | 0 | 0 |
+| [The Icefish That Swims With Transparent Blood](https://www.youtube.com/watch?v=mkqtD01pH4Y) | 2026-12-19 | 51s | 2 | 0 | 0 |
+| [Mercury's Day Is Longer Than Its Year – The Cosmic Paradox](https://www.youtube.com/watch?v=hP2Q7RprpYs) | 2026-12-19 | 52s | 0 | 0 | 0 |
+| [The Hagfish: Nature's Slime Monster That Chokes Sharks](https://www.youtube.com/watch?v=IzR2gwTNsPY) | 2026-12-18 | 44s | 3 | 0 | 0 |
+| [The Nose's Hidden Slime Factory: 1 Liter Daily](https://www.youtube.com/watch?v=PWmt8i5tvyg) | 2026-12-18 | 48s | 4 | 0 | 0 |
+| [Your Heart Is a Living Magnet: The Pulse Compass Secret](https://www.youtube.com/watch?v=xaRwmYV7kZE) | 2026-12-17 | 44s | 4 | 0 | 0 |
+| [The Sea Cucumber's Shocking Self‑Evisceration Survival Trick](https://www.youtube.com/watch?v=cWQG7F5BnV8) | 2026-12-17 | 53s | 4 | 0 | 0 |
+| [Mercury's Day Is Twice Its Year: Sunrise Every Two Years](https://www.youtube.com/watch?v=_YzwGB-ygkk) | 2026-12-17 | 47s | 0 | 0 | 0 |
+| [The Glass‑Headed Predator of the Deep Sea](https://www.youtube.com/watch?v=vhYZpRgx3E0) | 2026-12-16 | 48s | 0 | 0 | 0 |
+| [The SHOCKING Reason Your Skin Still Raises Hair](https://www.youtube.com/watch?v=KXKrcbLD7E4) | 2026-12-16 | 45s | 0 | 0 | 0 |
+| [The Venomous Mammal Hidden in Caribbean Night](https://www.youtube.com/watch?v=BH-NuUB9gg4) | 2026-12-16 | 52s | 0 | 0 | 0 |
